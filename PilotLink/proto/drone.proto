@@ -1,0 +1,10 @@
+syntax = "proto3";
+package pilot;
+
+message DroneStatus {
+    uint32 drone_id = 1;      // 无人机唯一ID
+    float distance = 2;       // VL53L0X 测得的避障距离
+    float pitch = 3;          // 俯仰角
+    float roll = 4;           // 横滚角
+    bool is_emergency = 5;    // 是否处于“急刹”状态
+}

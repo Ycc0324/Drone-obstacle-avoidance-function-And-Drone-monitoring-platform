@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+ea7ede8e58aab80f432b4b5152831eb6 drone.pb.h

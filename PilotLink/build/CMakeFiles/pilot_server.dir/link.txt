@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -O2 CMakeFiles/pilot_server.dir/src/main.cc.o CMakeFiles/pilot_server.dir/drone.pb.cc.o -o pilot_server  /usr/lib/x86_64-linux-gnu/libprotobuf.so -lpthread 

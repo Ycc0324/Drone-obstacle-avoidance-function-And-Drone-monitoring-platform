@@ -1,7 +1,6 @@
-hello git
-hello world
-nihaoya
-jigujiug
-woaini
-+++
-
+2026/3/18 Preliminary completion of the server's reception of data transmitted from drones
+Server environment: Ubuntu 22.04.5 LTS
+Tech stack:
+1. Protobuf protocol - serialization and deserialization of drone data transmission
+2. CMake - compilation of the entire project
+3. UDP - real-time monitoring of drone status changes to determine the drone's current forward obstacle avoidance

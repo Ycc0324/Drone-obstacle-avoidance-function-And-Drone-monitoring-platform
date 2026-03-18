@@ -1,0 +1,4 @@
+/home/ycc/gitcode/PilotLink/build/CMakeFiles/pilot_server.dir
+/home/ycc/gitcode/PilotLink/build/CMakeFiles/test_client.dir
+/home/ycc/gitcode/PilotLink/build/CMakeFiles/edit_cache.dir
+/home/ycc/gitcode/PilotLink/build/CMakeFiles/rebuild_cache.dir

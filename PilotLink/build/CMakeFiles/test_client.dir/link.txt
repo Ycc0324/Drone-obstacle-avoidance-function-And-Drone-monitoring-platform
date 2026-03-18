@@ -1,0 +1,1 @@
+/usr/bin/c++  -Wall -Wextra -O2 CMakeFiles/test_client.dir/src/test_client.cc.o CMakeFiles/test_client.dir/drone.pb.cc.o -o test_client  /usr/lib/x86_64-linux-gnu/libprotobuf.so -lpthread 
