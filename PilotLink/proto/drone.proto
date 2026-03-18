@@ -8,3 +8,4 @@ message DroneStatus {
     float roll = 4;           // 横滚角
     bool is_emergency = 5;    // 是否处于“急刹”状态
 }
+

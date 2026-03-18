@@ -368,3 +368,4 @@ inline void DroneStatus::set_is_emergency(bool value) {
 
 #include <google/protobuf/port_undef.inc>
 #endif  // GOOGLE_PROTOBUF_INCLUDED_GOOGLE_PROTOBUF_INCLUDED_drone_2eproto
+

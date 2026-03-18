@@ -81,6 +81,7 @@ public:
             exit(-1);
         }
     }
+    
     bool bindPort(uint16_t port) override
     {
         memset(&_addr, 0, sizeof(_addr));
